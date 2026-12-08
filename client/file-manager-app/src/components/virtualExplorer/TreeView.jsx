@@ -68,7 +68,7 @@ function TreeNode({
   setRenamingId,
   onRename,
   highlightFolderIds,
-  isRoot,
+  isRoot = false,
 }) {
   const hasChildren = node.children && node.children.length > 0;
   const isOpen = expanded.has(node.id);
@@ -161,7 +161,7 @@ function TreeNode({
             onClick={(e) => e.stopPropagation()}
             onBlur={(e) => onRename(node.id, e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === "Enter") onRename(node.id, e.target.value);
+              if (e.key === "Enter") onRename(node.id, e.currentTarget.value);
               if (e.key === "Escape") setRenamingId(null);
             }}
           />
@@ -232,7 +232,7 @@ function TreeNode({
   );
 }
 
-function MenuItem({ icon: Icon, label, onClick, danger }) {
+function MenuItem({ icon: Icon, label, onClick, danger = false }) {
   return (
     <button
       onClick={onClick}

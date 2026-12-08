@@ -10,7 +10,6 @@ import FileContextMenu from "@/components/virtualExplorer/FileContextMenu";
 
 import {
   buildTreeIndex,
-  findNode,
   getBreadcrumb,
   getFolderNameMap,
 } from "@/lib/virtualExplorerData";
@@ -217,8 +216,8 @@ export default function VirtualExplorer() {
         cmp = (a.sizeBytes ?? 0) - (b.sizeBytes ?? 0);
       } else if (sortBy === "modified") {
         cmp =
-          new Date(a.modified ?? 0) -
-          new Date(b.modified ?? 0);
+          new Date(a.modified ?? 0).getTime() -
+          new Date(b.modified ?? 0).getTime();
       } else {
         cmp = String(a[sortBy] ?? "").localeCompare(
           String(b[sortBy] ?? "")

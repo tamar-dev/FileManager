@@ -316,7 +316,7 @@ function Card({ title, desc, children }) {
   );
 }
 
-function Row({ label, value, children }) {
+function Row({ label, value, children = null }) {
   return (
     <div className="flex items-center justify-between py-3 border-t border-border/50 first:border-0">
       <div>
@@ -328,7 +328,7 @@ function Row({ label, value, children }) {
   );
 }
 
-function Toggle({ icon: Icon, label, desc, checked, onChange }) {
+function Toggle({ icon: Icon = null, label, desc, checked, onChange }) {
   return (
     <div className="flex items-center justify-between py-3 border-t border-border/50 first:border-0">
       <div className="flex items-center gap-2">

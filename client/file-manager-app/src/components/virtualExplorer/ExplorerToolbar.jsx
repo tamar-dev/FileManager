@@ -91,7 +91,7 @@ export default function ExplorerToolbar({
   );
 }
 
-function ToolButton({ icon: Icon, onClick, disabled, label }) {
+function ToolButton({ icon: Icon, onClick, disabled = false, label }) {
   return (
     <button
       onClick={onClick}
