@@ -297,7 +297,7 @@ function PropRow({
   icon: Icon,
   label,
   value,
-  mono,
+  mono = false,
 }) {
   return (
     <div className="flex items-start gap-2 py-1.5 border-b border-border/40">

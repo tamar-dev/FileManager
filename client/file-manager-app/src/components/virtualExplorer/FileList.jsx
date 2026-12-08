@@ -84,7 +84,7 @@ export default function FileList({
   );
 }
 
-function Th({ label, sortBy: col, current, dir, onSort, className }) {
+function Th({ label, sortBy: col = undefined, current, dir, onSort, className }) {
   const active = current === col;
   return (
     <th

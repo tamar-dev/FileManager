@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-export default function PageHeader({ title, subtitle, actions }) {
+export default function PageHeader({ title, subtitle, actions = null }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: -8 }}

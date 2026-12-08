@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { TrendingUp, TrendingDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-export default function StatCard({ icon: Icon, label, value, change, trend, color = "violet", delay = 0 }) {
+export default function StatCard({ icon: Icon, label, value, change = undefined, trend = undefined, color = "violet", delay = 0 }) {
   const colorMap = {
     violet: "from-violet-500/10 to-indigo-500/10 text-violet-600 dark:text-violet-400 border-violet-500/20",
     blue: "from-blue-500/10 to-cyan-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20",
