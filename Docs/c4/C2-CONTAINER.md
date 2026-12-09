@@ -29,8 +29,8 @@ graph TB
 
     subgraph "FileManager"
         React["React Client<br/>(client/file-manager-app)<br/>UI and interaction"]
-        Api["FileManager.Api<br/>.NET 9 Web API<br/>HTTP boundary / composition root"]
-        Cli["FileManager.Cli<br/>.NET 9 Console<br/>Secondary host / diagnostics"]
+        Api["FileManager.Api<br/>.NET 10 Web API<br/>HTTP boundary / composition root"]
+        Cli["FileManager.Cli<br/>.NET 10 Console<br/>Secondary host / diagnostics"]
         Application["FileManager.Application<br/>Use-case orchestration<br/>DTO contracts"]
         Core["FileManager.Core<br/>Domain model, abstractions,<br/>business rules"]
         Infrastructure["FileManager.Infrastructure<br/>EF Core, repositories,<br/>filesystem adapters"]
@@ -105,7 +105,7 @@ client/file-manager-app
 
 ### FileManager.Api
 
-**Technology:** .NET 9 Web API
+**Technology:** .NET 10 Web API
 
 **Responsibilities:**
 
@@ -128,7 +128,7 @@ client/file-manager-app
 
 ### FileManager.Cli
 
-**Technology:** .NET 9 Console Application
+**Technology:** .NET 10 Console Application
 
 **Responsibilities:**
 
@@ -158,7 +158,7 @@ search
 
 ### FileManager.Application
 
-**Technology:** .NET 9 Class Library
+**Technology:** .NET 10 Class Library
 
 **Responsibilities:**
 
@@ -193,7 +193,7 @@ IIndexingOrchestrationAppService
 
 ### FileManager.Core
 
-**Technology:** .NET 9 Class Library
+**Technology:** .NET 10 Class Library
 
 **Responsibilities:**
 
@@ -228,7 +228,7 @@ VirtualFolderFile
 
 ### FileManager.Infrastructure
 
-**Technology:** .NET 9 + EF Core
+**Technology:** .NET 10 + EF Core
 
 **Responsibilities:**
 

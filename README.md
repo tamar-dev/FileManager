@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img alt=".NET 9" src="https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet">
+  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet">
   <img alt="React 18" src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=111">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-local_metadata-003B57?logo=sqlite">
   <img alt="Status" src="https://img.shields.io/badge/status-active_development-C084FC">
@@ -117,8 +117,8 @@ For deeper technical context, see:
 
 ## Technology
 
-- **Backend:** C# 13, .NET 9, ASP.NET Core Minimal API
-- **Persistence:** Entity Framework Core 9 and SQLite
+- **Backend:** C# 14, .NET 10 LTS, ASP.NET Core Minimal API
+- **Persistence:** Entity Framework Core 10 and SQLite
 - **Frontend:** React 18, Vite, TanStack Query, Tailwind CSS, Radix UI
 - **Testing:** xUnit, FluentAssertions, Moq, and real SQLite integration tests
 - **Architecture:** Clean layering, dependency injection, repository and adapter boundaries
@@ -127,7 +127,7 @@ For deeper technical context, see:
 
 ### Prerequisites
 
-- [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 - [Node.js](https://nodejs.org/) with npm, for the React client
 - Git
 
@@ -136,7 +136,6 @@ For deeper technical context, see:
 ```bash
 git clone https://github.com/tamar-dev/FileManager.git
 cd FileManager
-git switch feature/indexing-performance
 dotnet restore FileManager.Engine.sln
 ```
 

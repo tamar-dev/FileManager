@@ -8,7 +8,11 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddOpenApi();
+builder.Services.AddOpenApi(options =>
+{
+    // Keep the existing OpenAPI 3.0 format for downstream tooling.
+    options.OpenApiVersion = Microsoft.OpenApi.OpenApiSpecVersion.OpenApi3_0;
+});
 
 builder.Services.AddFileManagerApplication();
 builder.Services.AddFileManagerInfrastructure();
